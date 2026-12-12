@@ -194,5 +194,6 @@ WhatsApp
 </div>
 <script>(function(){var b=document.querySelector('.menu-botao'),m=document.getElementById('menu');if(b&&m)b.addEventListener('click',function(){var a=m.classList.toggle('aberto');b.setAttribute('aria-expanded',a?'true':'false');b.innerHTML=b.innerHTML.replace(a?'Menu':'Fechar',a?'Fechar':'Menu');});})();document.querySelectorAll('[data-ano]').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 <script>(function(){var on="min-height: 48px; padding: 12px 24px; border-radius: 999px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; border: 1.5px solid #F3D9B1; background: #F3D9B1; color: #3D0A0D",off="min-height: 48px; padding: 12px 24px; border-radius: 999px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; border: 1.5px solid #F3D9B1; background: transparent; color: #F3D9B1";var bs=document.querySelectorAll('[data-aba]');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){var s=x===b;x.setAttribute('aria-selected',s?'true':'false');x.setAttribute('style',s?on:off);document.getElementById('painel-'+x.dataset.aba).hidden=!s;});});});})();</script>
+
 </body>
 </html>
